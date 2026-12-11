@@ -1,0 +1,15 @@
+services:
+  incidentlens:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      OLLAMA_URL: http://host.docker.internal:11434
+      INCIDENTLENS_ANALYST_KEY: ${INCIDENTLENS_ANALYST_KEY:-local-analyst}
+      INCIDENTLENS_OPERATOR_KEY: ${INCIDENTLENS_OPERATOR_KEY:-local-operator}
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - runs:/app/data
+volumes:
+  runs:
