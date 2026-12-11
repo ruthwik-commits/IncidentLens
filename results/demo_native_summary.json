@@ -1,0 +1,43 @@
+{
+  "mode": "demo",
+  "engine": "native",
+  "note": "Synthetic signature-based sandbox; demo mode uses deterministic rules, not a trained or live LLM. Latency excludes deployment/network overhead; failed runs excluded from mean latency.",
+  "strategies": {
+    "raw": {
+      "cases": 40,
+      "root_cause_accuracy": 0.75,
+      "supported_correct_rate": 0.0,
+      "correct_action_proposal_rate": null,
+      "incorrect_action_proposals": 0,
+      "mean_tool_calls": 1,
+      "mean_latency_ms": 0.318,
+      "successful_runs": 40,
+      "errors": 0,
+      "total_reported_tokens": 0
+    },
+    "single": {
+      "cases": 40,
+      "root_cause_accuracy": 1.0,
+      "supported_correct_rate": 1.0,
+      "correct_action_proposal_rate": null,
+      "incorrect_action_proposals": 0,
+      "mean_tool_calls": 3,
+      "mean_latency_ms": 0.613,
+      "successful_runs": 40,
+      "errors": 0,
+      "total_reported_tokens": 0
+    },
+    "multi": {
+      "cases": 40,
+      "root_cause_accuracy": 1.0,
+      "supported_correct_rate": 1.0,
+      "correct_action_proposal_rate": 1.0,
+      "incorrect_action_proposals": 0,
+      "mean_tool_calls": 3.5,
+      "mean_latency_ms": 0.967,
+      "successful_runs": 40,
+      "errors": 0,
+      "total_reported_tokens": 0
+    }
+  }
+}
